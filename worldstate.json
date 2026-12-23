@@ -2,39 +2,39 @@
  "cycles": [
   {
    "k": "地球",
-   "s": "白天",
-   "left": "即将结束"
+   "s": "夜晚",
+   "left": "10 分钟"
   },
   {
    "k": "金星",
-   "s": "寒冷",
+   "s": "温暖",
    "left": "即将结束"
   },
   {
    "k": "火卫二",
    "s": "沃姆",
-   "left": "即将结束"
+   "left": "10 分钟"
   },
   {
    "k": "扎里曼",
    "s": "已净化",
-   "left": "21 分钟"
+   "left": "10 分钟"
   },
   {
    "k": "双衍王境",
-   "s": "joy",
-   "left": "50 分钟"
+   "s": "sorrow",
+   "left": "1 小时 39 分"
   }
  ],
  "trader": {
   "k": "前往中",
   "n": "Kronia Relay (Saturn)",
-  "left": "2 天 18 小时"
+  "left": "2 天 13 小时"
  },
  "sortie": {
   "k": "Phorid",
   "n": "Infestation",
-  "left": "21 小时 50 分",
+  "left": "16 小时 39 分",
   "rows": [
    {
     "a": "Rescue",
@@ -52,10 +52,10 @@
  },
  "fissures": [
   {
-   "a": "Omnia Defense",
-   "b": "TauNode155",
-   "c": "即将结束",
-   "x": "Defense",
+   "a": "Omnia Survival",
+   "b": "TauNode124",
+   "c": "6 分钟",
+   "x": "Survival",
    "t": "Omnia",
    "h": 1,
    "s": 0
@@ -63,46 +63,10 @@
   {
    "a": "Omnia Survival",
    "b": "Yuvarium (Lua)",
-   "c": "即将结束",
+   "c": "3 分钟",
    "x": "Survival",
    "t": "Omnia",
-   "h": 1,
-   "s": 0
-  },
-  {
-   "a": "Omnia Void Flood",
-   "b": "Everview Arc (Zariman)",
-   "c": "即将结束",
-   "x": "Void Flood",
-   "t": "Omnia",
-   "h": 1,
-   "s": 0
-  },
-  {
-   "a": "Omnia Survival",
-   "b": "Persto (Deimos)",
-   "c": "即将结束",
-   "x": "Survival",
-   "t": "Omnia",
-   "h": 1,
-   "s": 0
-  },
-  {
-   "a": "Lith Defense",
-   "b": "Spear (Mars)",
-   "c": "即将结束",
-   "x": "Defense",
-   "t": "Lith",
-   "h": 1,
-   "s": 0
-  },
-  {
-   "a": "Lith Extermination",
-   "b": "Mariana (Earth)",
-   "c": "即将结束",
-   "x": "Extermination",
-   "t": "Lith",
-   "h": 1,
+   "h": 0,
    "s": 0
   },
   {
@@ -111,95 +75,32 @@
    "c": "即将结束",
    "x": "Void Cascade",
    "t": "Omnia",
-   "h": 1,
+   "h": 0,
    "s": 0
   },
   {
-   "a": "Requiem Extermination",
-   "b": "Dakata (Kuva Fortress)",
-   "c": "4 分钟",
-   "x": "Extermination",
-   "t": "Requiem",
-   "h": 1,
-   "s": 0
-  },
-  {
-   "a": "Meso Defense",
-   "b": "Casta (Ceres)",
-   "c": "即将结束",
+   "a": "Omnia Defense",
+   "b": "TauNode155",
+   "c": "32 分钟",
    "x": "Defense",
-   "t": "Meso",
-   "h": 1,
-   "s": 0
-  },
-  {
-   "a": "Meso Defense",
-   "b": "Gulliver (Phobos)",
-   "c": "即将结束",
-   "x": "Defense",
-   "t": "Meso",
-   "h": 1,
-   "s": 0
-  },
-  {
-   "a": "Meso Sabotage",
-   "b": "Enceladus (Saturn)",
-   "c": "即将结束",
-   "x": "Sabotage",
-   "t": "Meso",
-   "h": 1,
-   "s": 0
-  },
-  {
-   "a": "Axi Sabotage",
-   "b": "Cypress (Pluto)",
-   "c": "即将结束",
-   "x": "Sabotage",
-   "t": "Axi",
-   "h": 0,
-   "s": 0
-  },
-  {
-   "a": "Axi Spy",
-   "b": "Kelpie (Sedna)",
-   "c": "即将结束",
-   "x": "Spy",
-   "t": "Axi",
-   "h": 0,
-   "s": 0
-  },
-  {
-   "a": "Meso Spy",
-   "b": "Shklovsky (Phobos)",
-   "c": "4 分钟",
-   "x": "Spy",
-   "t": "Meso",
-   "h": 0,
-   "s": 0
-  },
-  {
-   "a": "Meso Defense",
-   "b": "Io (Jupiter)",
-   "c": "即将结束",
-   "x": "Defense",
-   "t": "Meso",
-   "h": 0,
-   "s": 0
-  },
-  {
-   "a": "Omnia Survival",
-   "b": "TauNode124",
-   "c": "即将结束",
-   "x": "Survival",
    "t": "Omnia",
-   "h": 0,
+   "h": 1,
    "s": 0
   },
   {
-   "a": "Neo Interception",
-   "b": "Umbriel (Uranus)",
-   "c": "28 分钟",
-   "x": "Interception",
+   "a": "Neo Mobile Defense",
+   "b": "Morax (Europa)",
+   "c": "17 分钟",
+   "x": "Mobile Defense",
+   "t": "Neo",
+   "h": 1,
+   "s": 0
+  },
+  {
+   "a": "Neo Mobile Defense",
+   "b": "Tiwaz (Void)",
+   "c": "5 分钟",
+   "x": "Mobile Defense",
    "t": "Neo",
    "h": 1,
    "s": 0
@@ -207,34 +108,205 @@
   {
    "a": "Neo Sabotage",
    "b": "Sao (Neptune)",
-   "c": "即将结束",
+   "c": "24 分钟",
    "x": "Sabotage",
    "t": "Neo",
    "h": 1,
    "s": 0
   },
   {
-   "a": "Neo Excavation",
-   "b": "Valefor (Europa)",
-   "c": "即将结束",
-   "x": "Excavation",
-   "t": "Neo",
+   "a": "Omnia Alchemy",
+   "b": "Cambire (Deimos)",
+   "c": "11 分钟",
+   "x": "Alchemy",
+   "t": "Omnia",
+   "h": 1,
+   "s": 0
+  },
+  {
+   "a": "Omnia Void Cascade",
+   "b": "Tuvul Commons (Zariman)",
+   "c": "25 分钟",
+   "x": "Void Cascade",
+   "t": "Omnia",
+   "h": 1,
+   "s": 0
+  },
+  {
+   "a": "Omnia Survival",
+   "b": "Circulus (Lua)",
+   "c": "14 分钟",
+   "x": "Survival",
+   "t": "Omnia",
    "h": 1,
    "s": 0
   },
   {
    "a": "Omnia Defense",
    "b": "TauNode155",
-   "c": "12 分钟",
+   "c": "50 分钟",
    "x": "Defense",
    "t": "Omnia",
    "h": 0,
    "s": 0
   },
   {
+   "a": "Neo Sabotage",
+   "b": "Marduk (Void)",
+   "c": "36 分钟",
+   "x": "Sabotage",
+   "t": "Neo",
+   "h": 0,
+   "s": 0
+  },
+  {
+   "a": "Requiem Extermination",
+   "b": "Dakata (Kuva Fortress)",
+   "c": "56 分钟",
+   "x": "Extermination",
+   "t": "Requiem",
+   "h": 1,
+   "s": 0
+  },
+  {
+   "a": "Axi Capture",
+   "b": "Isos (Eris)",
+   "c": "51 分钟",
+   "x": "Capture",
+   "t": "Axi",
+   "h": 0,
+   "s": 0
+  },
+  {
+   "a": "Axi Sabotage",
+   "b": "Cypress (Pluto)",
+   "c": "44 分钟",
+   "x": "Sabotage",
+   "t": "Axi",
+   "h": 0,
+   "s": 0
+  },
+  {
+   "a": "Lith Extermination",
+   "b": "E Gate (Venus)",
+   "c": "1 小时 12 分",
+   "x": "Extermination",
+   "t": "Lith",
+   "h": 0,
+   "s": 0
+  },
+  {
+   "a": "Axi Rescue",
+   "b": "Naga (Sedna)",
+   "c": "31 分钟",
+   "x": "Rescue",
+   "t": "Axi",
+   "h": 1,
+   "s": 0
+  },
+  {
+   "a": "Axi Defense",
+   "b": "Outer Terminus (Pluto)",
+   "c": "1 小时 14 分",
+   "x": "Defense",
+   "t": "Axi",
+   "h": 1,
+   "s": 0
+  },
+  {
+   "a": "Lith Spy",
+   "b": "Arval (Mars)",
+   "c": "1 小时 22 分",
+   "x": "Spy",
+   "t": "Lith",
+   "h": 1,
+   "s": 0
+  },
+  {
+   "a": "Lith Interception",
+   "b": "Cytherean (Venus)",
+   "c": "47 分钟",
+   "x": "Interception",
+   "t": "Lith",
+   "h": 1,
+   "s": 0
+  },
+  {
+   "a": "Lith Rescue",
+   "b": "Pacific (Earth)",
+   "c": "1 小时 3 分",
+   "x": "Rescue",
+   "t": "Lith",
+   "h": 1,
+   "s": 0
+  },
+  {
+   "a": "Meso Spy",
+   "b": "Shklovsky (Phobos)",
+   "c": "1 小时 35 分",
+   "x": "Spy",
+   "t": "Meso",
+   "h": 1,
+   "s": 0
+  },
+  {
+   "a": "Meso Rescue",
+   "b": "Anthe (Saturn)",
+   "c": "1 小时 10 分",
+   "x": "Rescue",
+   "t": "Meso",
+   "h": 1,
+   "s": 0
+  },
+  {
+   "a": "Meso Defense",
+   "b": "Io (Jupiter)",
+   "c": "1 小时 27 分",
+   "x": "Defense",
+   "t": "Meso",
+   "h": 0,
+   "s": 0
+  },
+  {
+   "a": "Meso Spy",
+   "b": "Dione (Saturn)",
+   "c": "1 小时 27 分",
+   "x": "Spy",
+   "t": "Meso",
+   "h": 0,
+   "s": 0
+  },
+  {
+   "a": "Requiem Rescue",
+   "b": "Garus (Kuva Fortress)",
+   "c": "55 分钟",
+   "x": "Rescue",
+   "t": "Requiem",
+   "h": 0,
+   "s": 0
+  },
+  {
+   "a": "Requiem Assault",
+   "b": "Koro (Kuva Fortress)",
+   "c": "1 小时 11 分",
+   "x": "Assault",
+   "t": "Requiem",
+   "h": 0,
+   "s": 0
+  },
+  {
+   "a": "Requiem Spy",
+   "b": "Pago (Kuva Fortress)",
+   "c": "48 分钟",
+   "x": "Spy",
+   "t": "Requiem",
+   "h": 0,
+   "s": 0
+  },
+  {
    "a": "Omnia Void Cascade",
-   "b": "Tuvul Commons (Zariman)",
-   "c": "38 分钟",
+   "b": "TauNode104",
+   "c": "57 分钟",
    "x": "Void Cascade",
    "t": "Omnia",
    "h": 0,
@@ -242,89 +314,26 @@
   },
   {
    "a": "Lith Spy",
-   "b": "Arval (Mars)",
-   "c": "即将结束",
+   "b": "Orvin-Haarc (Venus)",
+   "c": "29 分钟",
    "x": "Spy",
    "t": "Lith",
    "h": 0,
-   "s": 0
+   "s": 1
   },
   {
-   "a": "Lith Capture",
-   "b": "Venera (Venus)",
-   "c": "即将结束",
-   "x": "Capture",
-   "t": "Lith",
-   "h": 0,
-   "s": 0
-  },
-  {
-   "a": "Lith Capture",
-   "b": "Mantle (Earth)",
-   "c": "36 分钟",
-   "x": "Capture",
-   "t": "Lith",
-   "h": 0,
-   "s": 0
-  },
-  {
-   "a": "Neo Mobile Defense",
-   "b": "Tiwaz (Void)",
-   "c": "即将结束",
-   "x": "Mobile Defense",
+   "a": "Neo Spy",
+   "b": "Brom Cluster (Neptune)",
+   "c": "29 分钟",
+   "x": "Spy",
    "t": "Neo",
    "h": 0,
-   "s": 0
-  },
-  {
-   "a": "Neo Defense",
-   "b": "Stephano (Uranus)",
-   "c": "即将结束",
-   "x": "Defense",
-   "t": "Neo",
-   "h": 0,
-   "s": 0
-  },
-  {
-   "a": "Axi Interception",
-   "b": "Xini (Eris)",
-   "c": "47 分钟",
-   "x": "Interception",
-   "t": "Axi",
-   "h": 1,
-   "s": 0
-  },
-  {
-   "a": "Axi Survival",
-   "b": "Ani (Void)",
-   "c": "52 分钟",
-   "x": "Survival",
-   "t": "Axi",
-   "h": 1,
-   "s": 0
-  },
-  {
-   "a": "Requiem Disruption",
-   "b": "Tamu (Kuva Fortress)",
-   "c": "39 分钟",
-   "x": "Disruption",
-   "t": "Requiem",
-   "h": 0,
-   "s": 0
-  },
-  {
-   "a": "Requiem Survival",
-   "b": "Taveuni (Kuva Fortress)",
-   "c": "37 分钟",
-   "x": "Survival",
-   "t": "Requiem",
-   "h": 0,
-   "s": 0
+   "s": 1
   },
   {
    "a": "Meso Skirmish",
-   "b": "Kasio's Rest (Saturn)",
-   "c": "即将结束",
+   "b": "Nodo Gap (Saturn)",
+   "c": "29 分钟",
    "x": "Skirmish",
    "t": "Meso",
    "h": 0,
@@ -333,17 +342,8 @@
   {
    "a": "Lith Skirmish",
    "b": "Ogal Cluster (Earth)",
-   "c": "即将结束",
+   "c": "29 分钟",
    "x": "Skirmish",
-   "t": "Lith",
-   "h": 0,
-   "s": 1
-  },
-  {
-   "a": "Lith Volatile",
-   "b": "Beacon Shield Ring (Venus)",
-   "c": "即将结束",
-   "x": "Volatile",
    "t": "Lith",
    "h": 0,
    "s": 1
@@ -351,63 +351,63 @@
   {
    "a": "Axi Volatile",
    "b": "Profit Margin (Pluto)",
-   "c": "即将结束",
+   "c": "29 分钟",
    "x": "Volatile",
    "t": "Axi",
    "h": 0,
    "s": 1
   },
   {
-   "a": "Neo Extermination",
-   "b": "Nu-gua Mines (Neptune)",
-   "c": "即将结束",
-   "x": "Extermination",
-   "t": "Neo",
-   "h": 0,
-   "s": 1
-  },
-  {
-   "a": "Axi Skirmish",
-   "b": "R-9 Cloud (Veil)",
-   "c": "即将结束",
-   "x": "Skirmish",
+   "a": "Axi Survival",
+   "b": "Lu-yan (Veil)",
+   "c": "29 分钟",
+   "x": "Survival",
    "t": "Axi",
-   "h": 0,
-   "s": 1
-  },
-  {
-   "a": "Axi Spy",
-   "b": "Peregrine Axis (Pluto)",
-   "c": "40 分钟",
-   "x": "Spy",
-   "t": "Axi",
-   "h": 0,
-   "s": 1
-  },
-  {
-   "a": "Axi Extermination",
-   "b": "Calabash (Veil)",
-   "c": "40 分钟",
-   "x": "Extermination",
-   "t": "Axi",
-   "h": 0,
-   "s": 1
-  },
-  {
-   "a": "Lith Skirmish",
-   "b": "Bendar Cluster (Earth)",
-   "c": "40 分钟",
-   "x": "Skirmish",
-   "t": "Lith",
    "h": 0,
    "s": 1
   },
   {
    "a": "Lith Extermination",
    "b": "Bifrost Echo (Venus)",
-   "c": "40 分钟",
+   "c": "1 小时 29 分",
    "x": "Extermination",
    "t": "Lith",
+   "h": 0,
+   "s": 1
+  },
+  {
+   "a": "Lith Skirmish",
+   "b": "Bendar Cluster (Earth)",
+   "c": "1 小时 29 分",
+   "x": "Skirmish",
+   "t": "Lith",
+   "h": 0,
+   "s": 1
+  },
+  {
+   "a": "Axi Spy",
+   "b": "Peregrine Axis (Pluto)",
+   "c": "1 小时 29 分",
+   "x": "Spy",
+   "t": "Axi",
+   "h": 0,
+   "s": 1
+  },
+  {
+   "a": "Meso Skirmish",
+   "b": "Lupal Pass (Saturn)",
+   "c": "1 小时 29 分",
+   "x": "Skirmish",
+   "t": "Meso",
+   "h": 0,
+   "s": 1
+  },
+  {
+   "a": "Axi Spy",
+   "b": "Sambir Cloud (Veil)",
+   "c": "1 小时 29 分",
+   "x": "Spy",
+   "t": "Axi",
    "h": 0,
    "s": 1
   }
@@ -415,10 +415,10 @@
  "bounties": [
   {
    "syn": "地球 · 夜灵平野",
-   "left": "21 分钟",
+   "left": "10 分钟",
    "jobs": [
     {
-     "t": "清剿敌军",
+     "t": "俘获 Grineer 指挥官",
      "lv": "5-15",
      "rp": [
       "蓄能重划",
@@ -429,7 +429,7 @@
      ]
     },
     {
-     "t": "俘获其首领",
+     "t": "Sabotage the Enemy Supply Lines",
      "lv": "10-30",
      "rp": [
       "钢铁纤维",
@@ -441,7 +441,7 @@
      ]
     },
     {
-     "t": "Assassinate the Commander",
+     "t": "俘获其首领",
      "lv": "20-40",
      "rp": [
       "角斗士 圣盾",
@@ -453,7 +453,7 @@
      ]
     },
     {
-     "t": "破坏赏金",
+     "t": "搜索与救援",
      "lv": "30-50",
      "rp": [
       "角斗士 猛突",
@@ -465,7 +465,7 @@
      ]
     },
     {
-     "t": "削弱 Grineer 据点",
+     "t": "Capture the Grineer Agent",
      "lv": "40-60",
      "rp": [
       "5 夜灵之息",
@@ -476,7 +476,7 @@
      ]
     },
     {
-     "t": "Find the Hidden Artifact",
+     "t": "夺回失窃圣物",
      "lv": "100-100",
      "rp": [
       "5 夜灵之息",
@@ -490,7 +490,7 @@
   },
   {
    "syn": "火卫二 · 魔胎之境",
-   "left": "21 分钟",
+   "left": "10 分钟",
    "jobs": [
     {
      "t": "Core Samples",
@@ -504,7 +504,7 @@
      ]
     },
     {
-     "t": "回收金属",
+     "t": "以力破局",
      "lv": "15-25",
      "rp": [
       "600 Endo",
@@ -526,7 +526,7 @@
      ]
     },
     {
-     "t": "净化土地",
+     "t": "回收金属",
      "lv": "30-40",
      "rp": [
       "750 Endo",
@@ -537,7 +537,7 @@
      ]
     },
     {
-     "t": "为了科学！",
+     "t": "异常回收",
      "lv": "40-60",
      "rp": [
       "阿耶檀识琥珀星",
@@ -562,10 +562,10 @@
   },
   {
    "syn": "金星 · 奥布山谷",
-   "left": "21 分钟",
+   "left": "10 分钟",
    "jobs": [
     {
-     "t": "血之遗物",
+     "t": "Falling Star",
      "lv": "5-15",
      "rp": [
       "100 奥席金属",
@@ -577,7 +577,7 @@
      ]
     },
     {
-     "t": "猎杀行动",
+     "t": "Agent Down",
      "lv": "10-30",
      "rp": [
       "15X Mytocardia Spore",
@@ -589,7 +589,7 @@
      ]
     },
     {
-     "t": "Archaeology",
+     "t": "软件诡计",
      "lv": "20-40",
      "rp": [
       "200 Endo",
@@ -601,7 +601,7 @@
      ]
     },
     {
-     "t": "Network Collapse",
+     "t": "作战情报",
      "lv": "30-50",
      "rp": [
       "Vazarin 晶体",
@@ -612,7 +612,7 @@
      ]
     },
     {
-     "t": "作战情报",
+     "t": "资源窃取",
      "lv": "40-60",
      "rp": [
       "400 Endo",
@@ -623,7 +623,7 @@
      ]
     },
     {
-     "t": "Tax the Taxmen",
+     "t": "生命证明",
      "lv": "100-100",
      "rp": [
       "400 Endo",
@@ -640,11 +640,6 @@
   "season": 18,
   "rows": [
    {
-    "a": "Shiny",
-    "b": "Pick up 8 Mods",
-    "c": "1000 声望"
-   },
-   {
     "a": "Just Visiting",
     "b": "Visit a Featured Dojo",
     "c": "1000 声望"
@@ -652,6 +647,11 @@
    {
     "a": "Meltdown",
     "b": "Kill 150 Enemies with Corrosive Damage",
+    "c": "1000 声望"
+   },
+   {
+    "a": "Sword Dance",
+    "b": "Kill 150 Enemies with a Melee Weapon",
     "c": "1000 声望"
    },
    {
@@ -694,22 +694,22 @@
  "invasions": [
   {
    "a": "Cinxia (Ceres)",
-   "b": "Corpus 48% ／ Grineer 52%",
+   "b": "Corpus 42% ／ Grineer 58%",
    "c": ""
   },
   {
    "a": "Oceanum (Pluto)",
-   "b": "Grineer 74% ／ Corpus 26%",
+   "b": "Grineer 84% ／ Corpus 16%",
    "c": ""
   },
   {
    "a": "Psamathe (Neptune)",
-   "b": "Infested 25% ／ Corpus 75%",
+   "b": "Infested 6% ／ Corpus 94%",
    "c": ""
   },
   {
-   "a": "Tethys (Saturn)",
-   "b": "Infested 12% ／ Grineer 88%",
+   "a": "Numa (Saturn)",
+   "b": "Infested 98% ／ Grineer 2%",
    "c": ""
   }
  ],
@@ -717,12 +717,12 @@
   {
    "a": "Olympus (Mars)",
    "b": "Disruption",
-   "c": "3 天 20 小时"
+   "c": "3 天 15 小时"
   },
   {
    "a": "TauNode124",
    "b": "Survival",
-   "c": "3 天 20 小时"
+   "c": "3 天 15 小时"
   }
  ],
  "arbitration": {
@@ -735,13 +735,13 @@
   {
    "a": "Bronco",
    "b": "-40%",
-   "c": "5 小时 50 分"
+   "c": "39 分钟"
   }
  ],
  "invInventory": [],
  "steelPath": {
   "a": "Rifle Riven Mod",
-  "c": "5 天 4 小时"
+  "c": "4 天 23 小时"
  },
  "news": [
   {
@@ -770,5 +770,5 @@
    "c": "即将结束"
   }
  ],
- "updated": "2026-12-22 19:09 UTC"
+ "updated": "2026-12-23 00:20 UTC"
 }
